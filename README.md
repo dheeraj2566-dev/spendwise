@@ -75,3 +75,9 @@ Run backend unit tests with `npm test` from the `backend` folder.
 The scheme directory is seeded with source-linked summaries from the [Stand-Up India portal](https://www.standupmitra.in/Home/SUISchemes) and the [National Scholarship Portal](https://scholarships.gov.in/All-Scholarships). Check current eligibility, deadlines, and application requirements on the official sources before applying.
 
 The frontend and backend are maintained in separate folders.
+## Dashboard Features
+
+- View total income and expenses.
+- Track monthly budgets.
+- Monitor budget utilization.
+- View financial summaries.
